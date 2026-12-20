@@ -1,3 +1,52 @@
+@misc{lee2026consensus,
+      title={Consensus matching decoder for quantum low-density parity-check codes under circuit-level noise},
+      author={Seok-Hyung Lee and Jonghyun Lee and Jinyoung Ha and Byungkyu Ahn},
+      year={2026},
+      month={Dec},
+      eprint={2612.01535},
+      archivePrefix={arXiv},
+      primaryClass={quant-ph},
+      url={https://arxiv.org/abs/2612.01535},
+      bibtex_show = {true},
+      arxiv = {2612.01535},
+      inspirehep_id = {3236393},
+      preview = {lee2026consensus.png},
+      prefix = {Preprint},
+      abstract = {Quantum low-density parity-check (QLDPC) codes reduce the overhead of fault tolerance, but their circuit-level noise models contain many faults that flip three or more detectors and cannot be decomposed, ruling out direct minimum-weight perfect matching (MWPM). However, state-of-the-art software implementations of MWPM decode the surface code up to hundreds of times faster than belief propagation (BP)-based decoders, motivating efforts to use MWPM for non-matchable codes. Here we introduce consensus matching, which repeatedly solves MWPM on overlapping graphlike regions and applies dual updates to their costs, so that the regions gradually agree on the faults they share. With Relay-BP as the fallback and optional BP stages, we benchmark it on a [[144, 12, 12]] bivariate bicycle code and a [[225, 9, 6]] hypergraph product code. Relative to Relay-BP alone, the largest reductions per benchmark are 4.0-9.1 times in mean and 6.4-6.8 times in 99.9th-percentile decoding time at equal logical error rate, and 1.7-3.0 times in logical error rate at equal mean decoding time. These gains arise because most shots finish before the fallback and, where the regions agree, consensus matching is more accurate than the fallback. Our work shows that matching can be the main stage of fast circuit-level decoders for QLDPC codes.}
+}
+
+@article{zen2026low,
+      title={Low-valency scalable quantum error correction with a dynamic compass code},
+      author={Jun Zen and Xanda C. Kolesnikow and Campbell K. McLauchlan and Georgia M. Nixon and Thomas R. Scruby and Seok-Hyung Lee and Stephen D. Bartlett and Benjamin J. Brown and Robin Harper},
+      year={2026},
+      month={Dec},
+      journal = {PRX Quantum},
+      doi = {10.1103/ryc6-4zv4},
+      note = {Accepted},
+      bibtex_show = {true},
+      arxiv = {2604.14299},
+      inspirehep_id = {3145869},
+      preview = {zen2026low.png},
+      abstract = {The ongoing development of hardware that is capable of reliably executing general quantum algorithms requires quantum error-correcting codes that are both practical for realisation and rapidly reduce logical error rates as they are scaled up. Here we introduce the dynamic compass code, a code that can be implemented with a modest footprint on the heavy-hex lattice while also demonstrating a threshold. The dynamic code is obtained by choosing a novel measurement schedule for the syndrome extraction circuit of the heavy-hex subsystem code. We numerically evaluate its performance and observe that different choices of schedule can provide a trade-off in protection against logical errors in the $X$ vs $Z$ basis. We also demonstrate that this new measurement schedule provides the code with a threshold for stability experiments. We finally show how the dynamic compass code could be used for fault-tolerant logic by illustrating lattice surgery between code patches.}
+}
+
+@misc{kim2026parity,
+      title={Parity Push Post-Selection with Soft Parity Constraints for Quantum LDPC Codes},
+      author={Hong Jun Kim and Gun Sik Min and Seok-Hyung Lee and Jun Heo},
+      year={2026},
+      month={Nov},
+      eprint={2611.23759},
+      archivePrefix={arXiv},
+      primaryClass={quant-ph},
+      url={https://arxiv.org/abs/2611.23759},
+      bibtex_show = {true},
+      arxiv = {2611.23759},
+      inspirehep_id = {3230830},
+      preview = {kim2026parity.png},
+      prefix = {Preprint},
+      abstract = {Post-selection lowers the logical error rate of a quantum error-correcting code by rejecting unreliable shots. For a code with <i>K</i> logical observables, the logical gap, a standard post-selection criterion, involves 2<sup><i>K</i></sup> logical classes, and existing approximations to it suffer from a non-convergence error floor or a shielding effect. We introduce a decoder-agnostic post-selection strategy for quantum low-density parity-check (qLDPC) codes, called parity push post-selection (PPPS), which re-decodes a shot once per logical observable with a push toward the opposite parity. Each push adds one check node and one variable node to the Tanner graph of the detector error model, and we accept a shot only when every re-decoding returns a solution in the original logical class. We show that, with degenerate maximum-likelihood decoding, PPPS accepts a shot exactly when the logical gap exceeds the push strength λ. Applied with the Relay-BP decoder to the [[72,12,6]] bivariate bicycle code at <i>p</i> = 10<sup>−3</sup> and the [[144,12,12]] code at <i>p</i> = 3 × 10<sup>−3</sup> under circuit-level depolarizing noise, PPPS lowers the logical error rate by factors of about 50 and 75, respectively, at rejection rates near 1\%. We observe that PPPS rejects failures that prior post-selection strategies cannot reject, and thus shows improved performance.}
+}
+
 @misc{mclauchlan2026errorcorrected,
       title={Error-Corrected Memory and Logic on a Heavy-Hex Superconducting-Qubit Processor},
       author={Campbell K. McLauchlan and Georgia M. Nixon and Julien M. Drouet and Xanda C. Kolesnikow and Seok-Hyung Lee and James Raftery and Karthik Siva and Stephen D. Bartlett and Benjamin J. Brown and Robin Harper},
@@ -50,41 +99,6 @@
       abstract = {To produce an operable quantum computer that is made with imperfect hardware, we must design and test scalable quantum error-correcting codes that are suited for the devices we can build and, in unison, develop decoding strategies that accommodate device-specific noise characteristics. Here, we introduce the dynamic compass code, a subsystem code with a novel syndrome extraction cycle, that has a competitive threshold while making efficient use of qubits arranged on a heavy-hex lattice. We use a superconducting qubit array to implement a distance-5 instance of this code, and demonstrate how detailed noise characterisation can boost decoder performance to yield significant improvements in logical error rates. We perform averaged circuit eigenvalue sampling (ACES) to acquire detailed context-dependent error information on all elements of the syndrome extraction process. Furthermore, we leverage soft information produced from measurement devices to augment the decoder with measurement error information and detect leakage errors for exclusion through post-selection. Our noise-informed approach yields up to 38.3\% improvement in the logical error rate of a distance-5 implementation of the dynamic compass code in experiment.}
 }
 
-@misc{zen2026low,
-      title={Low-valency Scalable Quantum Error Correction with a Dynamic Compass Code},
-      author={Jun Zen and Xanda C. Kolesnikow and Campbell K. McLauchlan and Georgia M. Nixon and Thomas R. Scruby and Seok-Hyung Lee and Stephen D. Bartlett and Benjamin J. Brown and Robin Harper},
-      year={2026},
-      month={Apr},
-      eprint={2604.14299},
-      archivePrefix={arXiv},
-      primaryClass={quant-ph},
-      url={https://arxiv.org/abs/2604.14299},
-      bibtex_show = {true},
-      arxiv = {2604.14299},
-      inspirehep_id = {3145869},
-      preview = {zen2026low.png},
-      prefix = {Preprint},
-      abstract = {The ongoing development of hardware that is capable of reliably executing general quantum algorithms requires quantum error-correcting codes that are both practical for realisation and rapidly reduce logical error rates as they are scaled up. Here we introduce the dynamic compass code, a code that can be implemented with a modest footprint on the heavy-hex lattice while also demonstrating a threshold. The dynamic code is obtained by choosing a novel measurement schedule for the syndrome extraction circuit of the heavy-hex subsystem code. We numerically evaluate its performance and observe that different choices of schedule can provide a trade-off in protection against logical errors in the $X$ vs $Z$ basis. We also demonstrate that this new measurement schedule provides the code with a threshold for stability experiments. We finally show how the dynamic compass code could be used for fault-tolerant logic by illustrating lattice surgery between code patches.}
-}
-
-@article{lee2025photonic,
-      title={Photonic Hybrid Quantum Computing}, 
-      author={Jaehak Lee and Srikrishna Omkar and Yong Siah Teo and Seok-Hyung Lee and Hyukjoon Kwon and M. S. Kim and Hyunseok Jeong},
-      year={2025},
-      month={Dec},
-      journal = {Newton},
-      volume = {2},
-      pages = {100359},
-      bibtex_show = {true},
-      arxiv = {2510.00534},
-      doi = {10.1016/j.newton.2025.100359},
-      google_scholar_id = {vbGhcppDl1QC},
-      inspirehep_id = {3006146},
-      preview = {lee2025photonic.png},
-      prefix = {Review},
-      abstract = {Photons are a ubiquitous carrier of quantum information: they are fast, suffer minimal decoherence, and do not require huge cryogenic facilities. Nevertheless, their intrinsically weak photon-photon interactions remain a key obstacle to scalable quantum computing. This review surveys hybrid photonic quantum computing, which exploits multiple photonic degrees of freedom to combine the complementary strengths of discrete and bosonic encodings, thereby significantly mitigating the challenge of weak photon-photon interactions. We first outline the basic principles of discrete-variable, native continuous-variable, and bosonic-encoding paradigms. We then summarise recent theoretical advances and state-of-the-art experimental demonstrations with particular emphasis on the hybrid approach. Its unique advantages, such as efficient generation of resource states and nearly ballistic (active-feedforward-free) operations, are highlighted alongside remaining technical challenges. To facilitate a clear comparison, we explicitly present the error thresholds and resource overheads required for fault-tolerant quantum computing. Our work offers a focused overview that clarifies how the hybrid approach enables scalable and compatible architectures for quantum computing.}
-}
-
 @misc{baek2025sdqc,
       title={SDQC: Distributed Quantum Computing Architecture Utilizing Entangled Ion Qubit Shuttling}, 
       author={Seunghyun Baek and Seok-Hyung Lee and Dongmoon Min and Junki Kim},
@@ -123,6 +137,25 @@
       selected = {true},
       note = {[>100 scites](https://scirate.com/arxiv/2510.05795)},
       abstract = {Post-selection strategies that discard low-confidence computational results can significantly improve the effective fidelity of quantum error correction at the cost of reduced acceptance rates, which can be particularly useful for offline resource state generation. Prior work has primarily relied on the "logical gap" metric with the minimum-weight perfect matching decoder, but this approach faces fundamental limitations including computational overhead that scales exponentially with the number of logical qubits and poor generalizability to arbitrary codes beyond surface codes. We develop post-selection strategies based on computationally efficient heuristic confidence metrics that leverage error cluster statistics (specifically, aggregated cluster sizes and log-likelihood ratios) from clustering-based decoders, which are applicable to arbitrary quantum low-density parity check (QLDPC) codes. We validate our method through extensive numerical simulations on surface codes, bivariate bicycle codes, and hypergraph product codes, demonstrating orders of magnitude reductions in logical error rates with moderate abort rates. For instance, applying our strategy to the [[144,12,12]] bivariate bicycle code achieves approximately three orders of magnitude reduction in the logical error rate with an abort rate of only 1% (19%) at a physical error rate of 0.1% (0.3%). Additionally, we integrate our approach with the sliding-window framework for real-time decoding, featuring early mid-circuit abort decisions that eliminate unnecessary overheads. Notably, its performance matches or even surpasses the original strategy for global decoding, while exhibiting favorable scaling in the number of rounds. Our approach provides a practical foundation for efficient post-selection in fault-tolerant quantum computing with QLDPC codes.}
+}
+
+@article{lee2025photonic,
+      title={Photonic Hybrid Quantum Computing},
+      author={Jaehak Lee and Srikrishna Omkar and Yong Siah Teo and Seok-Hyung Lee and Hyukjoon Kwon and M. S. Kim and Hyunseok Jeong},
+      year={2026},
+      month={Mar},
+      journal = {Newton},
+      volume = {2},
+      number = {3},
+      pages = {100359},
+      bibtex_show = {true},
+      arxiv = {2510.00534},
+      doi = {10.1016/j.newton.2025.100359},
+      google_scholar_id = {vbGhcppDl1QC},
+      inspirehep_id = {3006146},
+      preview = {lee2025photonic.png},
+      prefix = {Review},
+      abstract = {Photons are a ubiquitous carrier of quantum information: they are fast, suffer minimal decoherence, and do not require huge cryogenic facilities. Nevertheless, their intrinsically weak photon-photon interactions remain a key obstacle to scalable quantum computing. This review surveys hybrid photonic quantum computing, which exploits multiple photonic degrees of freedom to combine the complementary strengths of discrete and bosonic encodings, thereby significantly mitigating the challenge of weak photon-photon interactions. We first outline the basic principles of discrete-variable, native continuous-variable, and bosonic-encoding paradigms. We then summarise recent theoretical advances and state-of-the-art experimental demonstrations with particular emphasis on the hybrid approach. Its unique advantages, such as efficient generation of resource states and nearly ballistic (active-feedforward-free) operations, are highlighted alongside remaining technical challenges. To facilitate a clear comparison, we explicitly present the error thresholds and resource overheads required for fault-tolerant quantum computing. Our work offers a focused overview that clarifies how the hybrid approach enables scalable and compatible architectures for quantum computing.}
 }
 
 @article{lee2025low,
@@ -184,6 +217,7 @@
   number = {10},
   pages = {17},
   publisher = {Korean Physical Society},
+  doi = {10.3938/PhiT.33.028},
   url = {https://webzine.kps.or.kr/?p=5_view&idx=17024},
   prefix = {Magazine},
   bibtex_show = {true},
@@ -242,6 +276,7 @@ publisher = {Optica Publishing Group},
 title = {Highly Fault-Tolerant Quantum Computing Using Both Discrete and Continuous Variables of Light},
 year = {2023},
 month = {june},
+doi = {10.1364/QUANTUM.2023.QTu4A.6},
 url = {https://opg.optica.org/abstract.cfm?URI=QUANTUM-2023-QTu4A.6},
 bibtex_show = {true},
 google_scholar_id = {Z5m8FVwuT1cC},
